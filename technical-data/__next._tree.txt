@@ -1,0 +1,7 @@
+:HL["/imr-website/_next/static/chunks/12us41gumm0ix.css","style"]
+:HL["/imr-website/_next/static/chunks/094ximct7jw8r.css","style"]
+:HL["/imr-website/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/imr-website/_next/static/media/82450a180bcad83c-s.p.0p-wng2nn8o-p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"technical-data","h":96,"c":"$Q2"}]]
+0:{"b":"wf82CPoYBelqb91TG1PlR","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
